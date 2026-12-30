@@ -5,7 +5,7 @@
   "homepage": "https://wayd-7b7d5.firebaseapp.com/",
   "dependencies": {
     "bootstrap": "^4.6.2",
-    "firebase": "^12.19.0",
+    "firebase": "^13.5.1",
     "react": "^16.14.0",
     "react-dom": "^16.14.0",
     "express": "^4.22.2",
